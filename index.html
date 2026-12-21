@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Library</title>
+  </head>
+  <body>
+    <div id="root"><a href="./docs/index.html">Open Book Library</a></div>
+    <!-- Static hosting fallback. Vite replaces this script during development and builds. -->
+    <script id="static-entry">
+      location.replace("./docs/index.html" + location.search + location.hash);
+    </script>
+  </body>
+</html>
